@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://keyo5.dev/">
-    <img src="https://img.shields.io/badge/Personal_Site-keyo5.dev-5BA4E6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website" />
+    <img src="https://img.shields.io/badge/Website-keyo5.dev-5BA4E6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website" />
   </a>
   <a href="https://keyooooo.github.io/blog/">
     <img src="https://img.shields.io/badge/Blog-Articles-161B22?style=for-the-badge&logo=hugo&logoColor=FF4088" alt="Blog" />
@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/Email-qiezige777%40outlook.com-161B22?style=for-the-badge&logo=minutemailer&logoColor=5BA4E6" alt="Email" />
   </a>
   <a href="https://keyooooo.github.io/blog/index.xml">
-    <img src="https://img.shields.io/badge/RSS-Subscribe-161B22?style=for-the-badge&logo=rss&logoColor=FFA500" alt="RSS" />
+    <img src="https://img.shields.io/badge/RSS-Feed-161B22?style=for-the-badge&logo=rss&logoColor=FFA500" alt="RSS" />
   </a>
 </p>
 
@@ -73,18 +73,19 @@
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Backend & AI Agent** | ![Go](https://img.shields.io/badge/Go-161B22?style=flat-square&logo=go&logoColor=00ADD8) ![Gin](https://img.shields.io/badge/Gin-161B22?style=flat-square&logo=gin&logoColor=008ECF) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688) ![LangGraph](https://img.shields.io/badge/LangGraph-161B22?style=flat-square&logo=langchain&logoColor=38BDF8) ![Eino](https://img.shields.io/badge/Eino_Agent-161B22?style=flat-square&logo=dependabot&logoColor=5BA4E6) |
-| **Frontend** | ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Vue.js](https://img.shields.io/badge/Vue.js-161B22?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-161B22?style=flat-square&logo=css&logoColor=663399) |
-| **Data, Vector & Messaging** | ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1) ![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=FF4438) ![Milvus](https://img.shields.io/badge/Milvus-161B22?style=flat-square&logo=milvus&logoColor=00A1EA) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-161B22?style=flat-square&logo=rabbitmq&logoColor=FF6600) ![Kafka](https://img.shields.io/badge/Kafka-161B22?style=flat-square&logo=apachekafka&logoColor=FFFFFF) |
+| **Backend & AI Agent** | ![Go](https://img.shields.io/badge/Go-161B22?style=flat-square&logo=go&logoColor=00ADD8) ![Gin](https://img.shields.io/badge/Gin-161B22?style=flat-square&logo=gin&logoColor=38BDF8) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688) ![LangGraph](https://img.shields.io/badge/LangGraph-161B22?style=flat-square&logo=langchain&logoColor=38BDF8) ![Eino](https://img.shields.io/badge/Eino_Agent-161B22?style=flat-square&logo=dependabot&logoColor=5BA4E6) |
+| **Frontend** | ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Vue.js](https://img.shields.io/badge/Vue.js-161B22?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-161B22?style=flat-square&logo=css&logoColor=A78BFA) |
+| **Data, Vector & Messaging** | ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=60A5FA) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=60A5FA) ![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=FF4438) ![Milvus](https://img.shields.io/badge/Milvus-161B22?style=flat-square&logo=milvus&logoColor=00A1EA) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-161B22?style=flat-square&logo=rabbitmq&logoColor=FF6600) ![Kafka](https://img.shields.io/badge/Kafka-161B22?style=flat-square&logo=apachekafka&logoColor=FFFFFF) |
 | **Cloud, DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-161B22?style=flat-square&logo=kubernetes&logoColor=326CE5) ![AWS](https://img.shields.io/badge/AWS-161B22?style=flat-square&logo=icloud&logoColor=FF9900) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624) ![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37) ![Hugo](https://img.shields.io/badge/Hugo-161B22?style=flat-square&logo=hugo&logoColor=FF4088) |
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=keyooooo&show_icons=true&hide_border=true&bg_color=00000000&title_color=5ba4e6&icon_color=5ba4e6&text_color=8b949e" alt="keyooooo's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keyooooo&layout=compact&hide_border=true&bg_color=00000000&title_color=5ba4e6&text_color=8b949e" alt="Top Languages" />
+  <a href="https://github.com/keyooooo">
+    <img src="https://streak-stats.demolab.com/?user=keyooooo&background=00000000&border=30363D&stroke=30363D&ring=5BA4E6&fire=5BA4E6&currStreakNum=5BA4E6&sideNums=8B949E&currStreakLabel=5BA4E6&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak Stats" />
+  </a>
 </div>
 
 ---
