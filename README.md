@@ -55,12 +55,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://keyo5.dev/"><strong>keyo5.dev</strong></a>
+      <a href="https://keyo5.dev/"><strong>keyo5.dev</strong></a><br/>
       <sub>React · TypeScript · WebGL · Web Audio</sub><br/><br/>
       Voyager 1-inspired personal homepage mapping 6 interstellar milestones with a custom 3D WebGL particle engine, Web Audio piano reverb synth, and live blog/repo sync.
     </td>
     <td width="50%" valign="top">
-      <a href="https://keyooooo.github.io/blog/"><strong>Keyo⁵'s Blog</strong></a> 
+      <a href="https://keyooooo.github.io/blog/"><strong>Keyo⁵'s Blog</strong></a><br/>
       <sub>Hugo · PaperMod · Twikoo · GitHub Actions</sub><br/><br/>
       Customized Hugo publication with minimalist layout, full-text highlighted search, floating TOC, Obsidian writing workflow, and self-hosted Twikoo comments.
     </td>
